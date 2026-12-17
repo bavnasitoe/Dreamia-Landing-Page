@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Satisfy&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,500;1,600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Original+Surfer&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&family=Satisfy&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('header.css');
+@import url('home.css');
+@import url('flavors.css');
+@import url('about.css');
+@import url('testimonials.css');
+@import url('footer.css');
+
+:root{
+    --strawberry: #ffb4ea;
+    --chocolat: #845748;
+    --oreo: #ffffff;
+    --peach: #f1581f;
+
+    --primary-color-1: #ffe8e9;
+    --primary-color-2: #fec8cb;
+    --primary-color-3: #faaaae;
+
+    --neutral-color-0:#fff;
+    --neutral-color-1:#1d1d1d;
+}
+
+*{
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: var(--neutral-color-0);
+}
+
+section {
+    padding: 28px 8%;
+}
+
+.satisfy-regular {
+  font-family: "Satisfy", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.original-surfer-regular {
+  font-family: "Original Surfer", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.btn-default{
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primary-color-2);
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-weight: 600;
+    box-shadow: 0px 0px 10px 2px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    color: var(--neutral-color-1);
+}
+
+.btn-default:hover{
+    background-color: var(--primary-color-3);
+}
+
+.socialmedia-buttons {
+    display: flex;
+    gap: 18px;
+}
+
+.socialmedia-buttons a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 40px;
+    background-color: var(--neutral-color-0);
+    font-size: 1.25rem;
+    border-radius: 10px;
+    text-decoration: none;
+    color: var(--neutral-color-1);
+    box-shadow: 0px 0px 12px 4px rgba(0, 0, 0, 0.1);
+    transition: box-shadow .3s ease;
+}
+
+.socialmedia-buttons a:hover{
+    box-shadow: 0px 0px 12px 8px rgba(0, 0, 0, 0.1);
+}
+
+.section-title{
+    color: var(--primary-color-3);
+}
+
+
+
+
+

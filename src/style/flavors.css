@@ -1,0 +1,108 @@
+#flavors {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+#flavours {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    margin: 24px;
+}
+
+.flavour {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 20px;
+    gap: 18px;
+    width: 25%;
+    padding: 20px;
+    background-color: var(--neutral-color-0);
+    box-shadow: 0px 0px 12px 4px rgba(0, 0, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.flavour:hover{
+    box-shadow: 0px 0px 12px 8px rgba(0, 0, 0, 0.1);
+}
+
+.flavour-heart {
+    position: absolute;
+    background-color: var(--primary-color-3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.563rem;
+    color: var(--neutral-color-0);
+    width: 65px;
+    height: 65px;
+    right: -10px;
+    top: -10px;
+    border-radius: 0px 37.5px 0px 42.5px;
+}
+
+#strawberry-title{
+    color: var(--strawberry);
+}
+
+#chocolat-title{
+    color: var(--chocolat);
+}
+
+#cookie-title{
+    color: var(--cookie);
+}
+
+#peach-title{
+    color: var(--peach);
+}
+
+.flavour-description {
+    color: var(--neutral-color-1);
+    text-align: center;
+}
+
+.flavour-rate i {
+    color: #e9a209;
+}
+
+.flavour-price{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.flavour-image {
+    width: 230px;
+    height: 60%;
+
+}
+
+@media screen and (max-width: 1170px) {
+    #flavours{
+       flex-wrap: wrap;
+       justify-content: center;
+    }
+
+    .flavour{
+        width: calc(50% - 12px);
+    }
+    
+}
+
+@media  screen and (max-width: 600px) {
+    .flavour{
+        width: 100%;
+    }
+
+    #menu .section-subtitle{
+        text-align: center;
+    }
+}
